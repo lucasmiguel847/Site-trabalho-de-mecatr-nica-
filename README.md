@@ -9,8 +9,8 @@
 | 📋 **Informações Gerais** | 📍 **Detalhes** |
 | :--- | :--- |
 | **Curso** | Mecatrônica |
-| **Tema** | Robótica em Ambiente de Mecatrônica |
-| **Local / Laboratório** | Sala 108 |
+| **Tema** | Habilidades com a mecatrônca |
+| **Local / Laboratório** | Sala 104 |
 
 ### 👥 Integrantes da Equipe
 - **Lucas Miguel**
