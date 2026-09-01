@@ -24,9 +24,8 @@ CORPO DA DESCRIÇÃO SOBRE O TRABALHO
 
 ## 📌 Sobre o Projeto
 
-Este projeto aborda a aplicação prática da **Robótica em Ambientes Mecatrônicos**, explorando a integração sinérgica entre **engenharia mecânica, eletrônica, controle e computação** para o desenvolvimento de sistemas automatizados de alta precisão, repetibilidade e eficiência.
+O curso de mecatrônica vai muito além das fábricas: ele transforma a forma de enxergar e resolver problemas no cotidiano. Ao integrar mecânica, eletrônica, programação e automação, a mecatrônica desenvolve o raciocínio lógico, a precisão prática e uma visão sistêmica aplicável em diversas situações diárias.
 
-O objetivo é documentar o funcionamento, a modelagem e a implementação de módulos robóticos industriais, cobrindo desde o sensoriamento até o controle em malha fechada.
 
 ---
 
