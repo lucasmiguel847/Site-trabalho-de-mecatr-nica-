@@ -8,7 +8,7 @@
 
 | 📋 **Informações Gerais** | 📍 **Detalhes** |
 | :--- | :--- |
-| **Curso** | Mecatrônica |
+| **Curso** | Mecatrônica 2 |
 | **Tema** | Habilidades com a mecatrônca |
 | **Local / Laboratório** | Sala 104 |
 
