@@ -32,8 +32,8 @@ O curso de mecatrônica vai muito além das fábricas: ele transforma a forma de
 ## 🎯 Aplicações Práticas
 
 * **Raciocínio Lógico e Resolução de Problemas:** vAprender a programar e identificar falhas em circuitos treina o cérebro para analisar problemas complexos de forma estruturada, dividindo-os em etapas menores para achar a solução rapidamente.
-* **Sistemas de *Pick and Place*:** Triagem e posicionamento ágil de peças em esteiras e linhas de envase/embalagem.
-* **Veículos Autônomos (AGVs / AMRs):** Logística e transporte interno de materiais com mapeamento de rotas e desvio de obstáculos.
+* **Manutenção e Reparo de Equipamentos Domésticos*:** O conhecimento em circuitos eletroeletrônicos e mecânica aplicada concede autonomia para realizar diagnósticos precisos em eletrodomésticos, ferramentas e veículos. Essa habilidade permite efetuar pequenos reparos e manutenções preventivas com segurança, reduzindo a dependência de serviços terceirizados e evitando custos desnecessários.
+* **Leitura e Interpretação Técnica** Logística e transporte interno de materiais com mapeamento de rotas e desvio de obstáculos.
 * **Controle de Qualidade Automatizado:** Integração com sensores industriais e visão computacional para inspeção de conformidade em tempo real.
 
 ---
